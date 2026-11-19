@@ -1,8 +1,8 @@
 ---
-title: What building legal AI teaches other domains about specialised agents
+title: Building domain-specific AI agents: 15 lessons from legal AI
 date: 2026-11-15
 category: Agents
-excerpt: Legal work punishes wrong answers, checks every source and holds a named person responsible. The habits that survive there are the ones a clinical, financial or engineering agent needs too.
+excerpt: Legal AI has to survive opposing counsel, changing law and a lawyer's signature. Fifteen lessons from building it, for teams making AI agents in medicine, finance, insurance, engineering and security.
 related: when-should-a-legal-agent-stop-and-ask, an-ediscovery-agent-should-leave-a-trail, is-this-case-still-good-law
 ---
 
