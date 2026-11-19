@@ -3,10 +3,10 @@ title: Building domain-specific AI agents: 15 lessons from legal AI
 date: 2026-11-15
 category: Agents
 excerpt: Legal AI has to survive opposing counsel, changing law and a lawyer's signature. Fifteen lessons from building it, for teams making AI agents in medicine, finance, insurance, engineering and security.
-related: when-should-a-legal-agent-stop-and-ask, an-ediscovery-agent-should-leave-a-trail, is-this-case-still-good-law
+related: when-should-a-legal-agent-stop-and-ask, an-ediscovery-agent-should-leave-a-trail, recall-first-vs-precision-first
 ---
 
-Several earlier posts on this blog are about legal AI: [how to tune retrieval](/blog/recall-first-vs-precision-first), [how to check a case is still good law](/blog/is-this-case-still-good-law), [what an agent should record](/blog/an-ediscovery-agent-should-leave-a-trail), and [when it should stop and ask](/blog/when-should-a-legal-agent-stop-and-ask). Very little of it is really about law. The legal details are examples of problems that every specialised domain has, and law happens to be a place where those problems cannot be ignored.
+Several earlier posts on this blog are about legal AI: [how to tune retrieval](/blog/recall-first-vs-precision-first), [what an agent should record](/blog/an-ediscovery-agent-should-leave-a-trail), and [when it should stop and ask](/blog/when-should-a-legal-agent-stop-and-ask). Very little of it is really about law. The legal details are examples of problems that every specialised domain has, and law happens to be a place where those problems cannot be ignored.
 
 This post takes the lessons out of their legal setting and restates them for anyone building an agent for medicine, finance, insurance, engineering, compliance, security or science. It also covers where the comparison stops working, because some things about law do not carry over.
 
@@ -55,7 +55,7 @@ The recall-first tasks share a shape. Positives are rare, a person or a later st
 Write down which shape each task has before choosing a model, a retriever or a threshold. Many tuning arguments on a team end once that sentence is written, because they are disagreements about the cost of mistakes and not about the technology.
 
 ### 2. Relevance is not validity
-A legal retriever can find the perfect case, and the case can have been overruled six years ago. Nothing in the text of the case says so. The information lives in a different document, written later by a different court. That is the whole reason citators exist, and it is why [retrieval alone cannot answer whether a case is still good law](/blog/is-this-case-still-good-law).
+A legal retriever can find the perfect case, and the case can have been overruled six years ago. Nothing in the text of the case says so. The information lives in a different document, written later by a different court. That is the whole reason citators exist, and it is why retrieval alone cannot answer whether a case is still good law.
 
 This is the most widely applicable lesson in the list, because nearly every domain has the same problem and far fewer of them have a citator.
 
